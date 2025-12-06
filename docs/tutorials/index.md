@@ -13,6 +13,15 @@ applications with ADK. Explore our collection below and happy building:
 
 <div class="grid cards" markdown>
 
+-   :material-road-variant: **Python learning roadmap**
+
+    ---
+
+    Master Python ADK from beginner to expert with our comprehensive
+    learning path covering all concepts in the right order.
+
+    [:octicons-arrow-right-24: View the roadmap](../tutorials/python-learning-roadmap.md)
+
 -   :material-console-line: **Multi-tool agent**
 
     ---
